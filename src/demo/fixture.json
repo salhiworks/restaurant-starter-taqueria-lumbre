@@ -1,0 +1,1842 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Chicago",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 20,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 7,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 23,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "261c34f0-8972-4000-829e-2265fc29d6a2",
+        "name": "Tacos",
+        "items": [
+          {
+            "id": "92c2f3a7-a5f4-490b-870e-8d6093e26722",
+            "name": "Al pastor",
+            "image": "photos/al-pastor.jpg",
+            "price": 375,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.281Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Pork in achiote and guajillo, shaved off the trompo with a sliver of roasted pineapple.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9f11a07e-117e-42a1-a43d-1c07a9f68cf7",
+            "name": "Suadero",
+            "image": "photos/suadero.jpg",
+            "price": 375,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.320Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Brisket cooked slowly in its own fat, then crisped on the plancha.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "09778615-a435-4250-b9d7-b0699fa4ae3b",
+            "name": "Carnitas",
+            "image": "photos/carnitas.jpg",
+            "price": 350,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.340Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Pork shoulder simmered in lard with orange peel, crisped to order.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "669eef0b-4f6a-4ce5-9d28-ae3ff6fe3220",
+            "name": "Bistec",
+            "image": null,
+            "price": 400,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.348Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Thin-cut beef seared hard with onions.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2ad9c1f9-7e5c-45f9-a296-30f76f1e279b",
+            "name": "Campechano",
+            "image": null,
+            "price": 425,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.356Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Bistec and chorizo together, chopped fine.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "12b70ae6-f9b3-4880-b35f-bf7329a41ecb",
+            "name": "Pollo asado",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.364Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Chicken thigh in citrus and achiote, charred over the grill.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d3bb6767-1dc0-4a31-9d2e-13e5236a6ca9",
+            "name": "Lengua",
+            "image": null,
+            "price": 475,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-21T14:49:34.772Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Beef tongue, braised soft, chopped and crisped.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "719ed786-455b-4af8-b9d5-94a6043f705f",
+            "name": "Hongos",
+            "image": "photos/hongos.jpg",
+            "price": 350,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.382Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Oyster mushrooms with garlic, epazote and chile de árbol. Vegan on corn.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2c1776e9-fc6c-42d3-8841-0a2c0dcaeb91",
+            "name": "Nopal y queso",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.392Z",
+            "categoryId": "261c34f0-8972-4000-829e-2265fc29d6a2",
+            "description": "Grilled cactus paddle and griddled panela cheese.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:49:34.243Z",
+        "description": "By the piece, on two small tortillas. Corn or flour, and the salsa bar is free."
+      },
+      {
+        "id": "25d6a5ba-5436-4b6d-8d10-76d15523886d",
+        "name": "Breakfast tacos",
+        "items": [
+          {
+            "id": "290ae511-3cd3-469b-9329-0389d1b34af2",
+            "name": "Papa y huevo",
+            "image": "photos/papa-huevo.jpg",
+            "price": 300,
+            "visible": true,
+            "groupIds": [
+              "3a06bf92-efda-4792-aeef-c3d1d4dffb69",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "af2f327e-cffc-4003-a1d9-7e420a6f3e56"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.417Z",
+            "categoryId": "25d6a5ba-5436-4b6d-8d10-76d15523886d",
+            "description": "Scrambled egg and griddled potato.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "525a067f-5fc5-463c-896c-3902db9b1551",
+            "name": "Chorizo y huevo",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [
+              "3a06bf92-efda-4792-aeef-c3d1d4dffb69",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "af2f327e-cffc-4003-a1d9-7e420a6f3e56"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.429Z",
+            "categoryId": "25d6a5ba-5436-4b6d-8d10-76d15523886d",
+            "description": "Pork chorizo scrambled with egg.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b38b8952-13e2-43ac-a9da-6ae7d5bd266c",
+            "name": "Bacon, egg & cheese",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [
+              "3a06bf92-efda-4792-aeef-c3d1d4dffb69",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "af2f327e-cffc-4003-a1d9-7e420a6f3e56"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.436Z",
+            "categoryId": "25d6a5ba-5436-4b6d-8d10-76d15523886d",
+            "description": "Thick bacon, scrambled egg and cheddar.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "af84ae18-fa76-4732-a4bc-4d4ec379ff9b",
+            "name": "Migas",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [
+              "3a06bf92-efda-4792-aeef-c3d1d4dffb69",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "af2f327e-cffc-4003-a1d9-7e420a6f3e56"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.443Z",
+            "categoryId": "25d6a5ba-5436-4b6d-8d10-76d15523886d",
+            "description": "Egg scrambled with crisp tortilla strips, onion, jalapeño and cheese.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a062274b-03c1-4222-bb3d-724ba75bac28",
+            "name": "Bean & cheese",
+            "image": null,
+            "price": 275,
+            "visible": true,
+            "groupIds": [
+              "3a06bf92-efda-4792-aeef-c3d1d4dffb69",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "af2f327e-cffc-4003-a1d9-7e420a6f3e56"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.448Z",
+            "categoryId": "25d6a5ba-5436-4b6d-8d10-76d15523886d",
+            "description": "Refried pinto beans and melted cheddar.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [
+          {
+            "end": "11:00",
+            "start": "06:30",
+            "weekday": 1
+          },
+          {
+            "end": "11:00",
+            "start": "06:30",
+            "weekday": 2
+          },
+          {
+            "end": "11:00",
+            "start": "06:30",
+            "weekday": 3
+          },
+          {
+            "end": "11:00",
+            "start": "06:30",
+            "weekday": 4
+          },
+          {
+            "end": "11:00",
+            "start": "06:30",
+            "weekday": 5
+          },
+          {
+            "end": "11:00",
+            "start": "06:30",
+            "weekday": 6
+          },
+          {
+            "end": "11:00",
+            "start": "07:00",
+            "weekday": 7
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.252Z",
+        "description": "Every morning until eleven, on flour."
+      },
+      {
+        "id": "6008945a-8c01-475e-abe5-66db52b22ebd",
+        "name": "Plates & more",
+        "items": [
+          {
+            "id": "d957989e-43b0-4360-91d5-b9a5c157dae4",
+            "name": "Quesabirria",
+            "image": "photos/quesabirria.jpg",
+            "price": 1450,
+            "visible": true,
+            "groupIds": [
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.456Z",
+            "categoryId": "6008945a-8c01-475e-abe5-66db52b22ebd",
+            "description": "Three griddled tacos of birria and melted Oaxaca cheese, with a cup of consomé for dipping.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b87ddbf1-f076-4aa1-9372-bea879e1c536",
+            "name": "Plato de tacos",
+            "image": null,
+            "price": 1300,
+            "visible": true,
+            "groupIds": [
+              "6dd78564-92f3-4a2c-9c33-d60a4e9f00fb",
+              "4f784ffb-6940-4548-b499-d3ad248449ab",
+              "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.468Z",
+            "categoryId": "6008945a-8c01-475e-abe5-66db52b22ebd",
+            "description": "Three tacos of one meat, with red rice and charro beans.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b92a7d15-703a-4c91-9a0f-75d4dc4dd781",
+            "name": "La docena",
+            "image": "photos/docena.jpg",
+            "price": 4200,
+            "visible": true,
+            "groupIds": [
+              "58bbce04-eb4f-4454-85bf-40aa0cb5c107",
+              "4f784ffb-6940-4548-b499-d3ad248449ab"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.485Z",
+            "categoryId": "6008945a-8c01-475e-abe5-66db52b22ebd",
+            "description": "Twelve tacos for the office, wrapped by the dozen, with onions, cilantro, limes and four salsas on the side.",
+            "dietaryTags": [],
+            "maxQuantity": 5,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0e0129fa-57a8-4bcf-ba8b-027b6d0f5c28",
+            "name": "Gringa al pastor",
+            "image": null,
+            "price": 800,
+            "visible": true,
+            "groupIds": [
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+              "d023ce58-976e-409a-9da1-4c801c1e1e41"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.507Z",
+            "categoryId": "6008945a-8c01-475e-abe5-66db52b22ebd",
+            "description": "Al pastor and melted Oaxaca cheese between two griddled flour tortillas.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1a4f3443-afb0-466a-b987-ea57a36e4ed9",
+            "name": "Torta de milanesa",
+            "image": null,
+            "price": 1150,
+            "visible": true,
+            "groupIds": [
+              "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.517Z",
+            "categoryId": "6008945a-8c01-475e-abe5-66db52b22ebd",
+            "description": "Breaded steak, black beans, avocado, panela and pickled jalapeño on a toasted bolillo.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:49:34.260Z",
+        "description": "Bigger orders, for the table or the office."
+      },
+      {
+        "id": "fa0565ec-dc2e-49c9-9646-be77ba73ebc6",
+        "name": "Sides",
+        "items": [
+          {
+            "id": "8f5b0173-6628-40fb-a911-37e05c53bf09",
+            "name": "Frijoles charros",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "48d1db3d-34a8-423f-befe-098c105b4074",
+                "name": "Cup",
+                "price": 350,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "919bd06e-4378-4d94-ad31-73d4d505386e",
+                "name": "Pint",
+                "price": 700,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.548Z",
+            "categoryId": "fa0565ec-dc2e-49c9-9646-be77ba73ebc6",
+            "description": "Pinto beans with bacon, chorizo and jalapeño.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b8491717-446f-4a65-88e3-b8aef3c4ed06",
+            "name": "Elote en vaso",
+            "image": "photos/elote.jpg",
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.573Z",
+            "categoryId": "fa0565ec-dc2e-49c9-9646-be77ba73ebc6",
+            "description": "Corn off the cob with mayo, cotija, lime and chile.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e7358eee-7dea-4a6d-8d7d-ea6f90b4af3d",
+            "name": "Guacamole & chips",
+            "image": "photos/guacamole.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "1d85ad06-1aff-4573-815e-fdd7ec5c9c0a",
+                "name": "Small",
+                "price": 550,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "db970b84-71ea-41ac-801f-3b42def37020",
+                "name": "Large",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.600Z",
+            "categoryId": "fa0565ec-dc2e-49c9-9646-be77ba73ebc6",
+            "description": "Mashed to order with lime, onion, serrano and cilantro.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "38f932aa-da63-48d2-a3e4-1d3579a291de",
+            "name": "Chips & salsa roja",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.614Z",
+            "categoryId": "fa0565ec-dc2e-49c9-9646-be77ba73ebc6",
+            "description": "Corn chips fried here, still warm.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9fa21f51-e086-4136-ba72-30aeee2ee61b",
+            "name": "Arroz rojo",
+            "image": null,
+            "price": 300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.623Z",
+            "categoryId": "fa0565ec-dc2e-49c9-9646-be77ba73ebc6",
+            "description": "Rice cooked with tomato and garlic.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:49:34.265Z",
+        "description": "Beans, corn, guacamole and chips fried here."
+      },
+      {
+        "id": "637462c3-96dd-484d-a2c5-6741508ae7b2",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "77dfa8b0-7d6b-4a5c-a08d-6235b15a8e2b",
+            "name": "Agua fresca",
+            "image": "photos/agua-fresca.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "ca23c27e-2d62-41ce-8051-c85a8610d19e"
+            ],
+            "variants": [
+              {
+                "id": "cb36b9e0-c864-475f-b93e-770c95c225e9",
+                "name": "16 oz",
+                "price": 350,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e60de5f9-c39a-4ad1-9831-74dceac4b1d3",
+                "name": "32 oz",
+                "price": 550,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.635Z",
+            "categoryId": "637462c3-96dd-484d-a2c5-6741508ae7b2",
+            "description": "Horchata is rice, cinnamon and milk. Jamaica and tamarindo are fruit and water.",
+            "dietaryTags": [
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "af005659-e788-4eac-a732-4ae5d381b64e",
+            "name": "Fruit soda",
+            "image": null,
+            "price": 325,
+            "visible": true,
+            "groupIds": [
+              "d1edb14f-26af-498a-94d4-58d7921dfdc1"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.644Z",
+            "categoryId": "637462c3-96dd-484d-a2c5-6741508ae7b2",
+            "description": "Mexican cane-sugar soda in a glass bottle.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "502c15e1-0565-465d-95f0-e400fd2a2fa8",
+            "name": "Café de olla",
+            "image": null,
+            "price": 300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.652Z",
+            "categoryId": "637462c3-96dd-484d-a2c5-6741508ae7b2",
+            "description": "Coffee brewed with cinnamon and piloncillo.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0b4a1be6-7168-48b5-8cbd-a50dd977cf32",
+            "name": "Bottled water",
+            "image": null,
+            "price": 200,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.659Z",
+            "categoryId": "637462c3-96dd-484d-a2c5-6741508ae7b2",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:49:34.270Z",
+        "description": "Aguas frescas are made every morning."
+      },
+      {
+        "id": "8dd7cb0f-c3df-419d-93ea-f3165ce9035b",
+        "name": "Sweet",
+        "items": [
+          {
+            "id": "1b3bb56c-36ce-4c08-b54a-85a31c18d5f1",
+            "name": "Churros",
+            "image": "photos/churros.jpg",
+            "price": 550,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.666Z",
+            "categoryId": "8dd7cb0f-c3df-419d-93ea-f3165ce9035b",
+            "description": "Three churros in cinnamon sugar, with cajeta for dipping.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "de763636-1ffa-426f-9f06-6f7e0c4bf215",
+            "name": "Arroz con leche",
+            "image": null,
+            "price": 400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:49:34.673Z",
+            "categoryId": "8dd7cb0f-c3df-419d-93ea-f3165ce9035b",
+            "description": "Rice pudding with cinnamon and raisins, served cold.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:49:34.276Z",
+        "description": "Something after the tacos."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T06:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "af2f327e-cffc-4003-a1d9-7e420a6f3e56",
+        "max": 2,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "7c018fb2-bbca-41b3-9855-864c18561e33",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 125,
+            "availableAgainAt": null
+          },
+          {
+            "id": "98794a7a-2ea4-4032-b574-270981ce4926",
+            "name": "Bacon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f5482a04-b7c6-41a3-9d71-691b3f07bd35",
+            "name": "Cheddar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.196Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "d023ce58-976e-409a-9da1-4c801c1e1e41",
+        "max": 3,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 10,
+        "options": [
+          {
+            "id": "d806a57a-527e-417f-b14d-585b34c2bf2d",
+            "name": "Melted Oaxaca cheese",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f2203069-55c7-45af-86a4-6f45f92e5765",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 125,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3853dc6e-af0f-4e8d-afd6-c793fa142ae0",
+            "name": "Extra meat",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "54fe8bd0-695f-424b-bb07-aa74fd9de042",
+            "name": "Grilled jalapeño",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.189Z",
+        "description": "Up to three."
+      },
+      {
+        "id": "f2ff06c5-7330-4a69-8a40-f031cdc9bc60",
+        "max": 1,
+        "min": 1,
+        "name": "Dressed",
+        "usedBy": 10,
+        "options": [
+          {
+            "id": "67c74311-6a5a-4cd5-a7ed-e7f8b2f19cc5",
+            "name": "Onion & cilantro",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5e2a23e3-b0fe-457c-8ab2-6a8a435f8692",
+            "name": "Grilled onions",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9ffb614b-fa1a-47da-923e-77626dda8da5",
+            "name": "Plain",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.171Z",
+        "description": ""
+      },
+      {
+        "id": "ca23c27e-2d62-41ce-8051-c85a8610d19e",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "a6e9a353-9d79-4d32-9198-ae3c741e6a4e",
+            "name": "Horchata",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b0173389-c552-403b-8d65-85cb011518de",
+            "name": "Jamaica",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a871f9ee-1db3-48c9-af89-52ce2101306f",
+            "name": "Tamarindo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.224Z",
+        "description": ""
+      },
+      {
+        "id": "d1edb14f-26af-498a-94d4-58d7921dfdc1",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "3101cc2c-d743-4f29-b026-2ab83b8909af",
+            "name": "Mandarin",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "465b8591-872b-4504-8ce0-73cf4df7b89e",
+            "name": "Tamarind",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "336620b1-4bbb-4ee8-9773-727f3b6921be",
+            "name": "Lime",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7b9b3854-4602-4f6e-bc60-a35e48ec9b43",
+            "name": "Grapefruit",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.232Z",
+        "description": ""
+      },
+      {
+        "id": "301c7d17-2bbe-4541-b49d-3a9cd34b1cd0",
+        "max": 3,
+        "min": 0,
+        "name": "Salsa bar",
+        "usedBy": 18,
+        "options": [
+          {
+            "id": "70ed3b38-2fa0-47e1-8a19-dc1a05b552b2",
+            "name": "Verde",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "811724ff-c200-44b8-9c1c-6da924085d54",
+            "name": "Roja",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3b97fd4e-7763-4058-ae37-d5789b184074",
+            "name": "Morita",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "11ae22a5-fc18-41fd-84fa-cd2a5c0fc13f",
+            "name": "Habanero",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7a8aec78-28cf-4a99-a30b-4b2c152fb7f6",
+            "name": "Pico de gallo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.180Z",
+        "description": "Up to three, free, on the side."
+      },
+      {
+        "id": "6dd78564-92f3-4a2c-9c33-d60a4e9f00fb",
+        "max": 1,
+        "min": 1,
+        "name": "The meat",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "22ff19d2-f9b3-4464-bd04-460fc1e56bcb",
+            "name": "Al pastor",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5424ded9-9ab1-44d9-b933-d446138eedb4",
+            "name": "Suadero",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7a78cae6-3d23-45b7-b25a-c5ff22e9a22a",
+            "name": "Carnitas",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c1c5c9c0-ca17-4a21-a822-da3aac76b1b8",
+            "name": "Bistec",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "35a98aa9-8623-4e99-9cbc-581f54eb9b75",
+            "name": "Pollo asado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d5032b2c-80a4-4ef9-ad7f-b95e7260194a",
+            "name": "Hongos",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.207Z",
+        "description": ""
+      },
+      {
+        "id": "58bbce04-eb4f-4454-85bf-40aa0cb5c107",
+        "max": 3,
+        "min": 1,
+        "name": "The meats",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "a362d7a7-c548-40f2-93c7-388fcdecd994",
+            "name": "Al pastor",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "df3438f1-b6a7-45b1-a456-edb57abc9638",
+            "name": "Suadero",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "64f59771-0e2b-4eac-8297-dddda7a21cc2",
+            "name": "Carnitas",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e7d88457-8130-4bf8-9f34-c71ffcffbaaf",
+            "name": "Bistec",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "19ebc220-f7cf-4112-859f-81bd11b38d9e",
+            "name": "Pollo asado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2e0870a8-2000-46c6-8701-95348d26ea5b",
+            "name": "Hongos",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.215Z",
+        "description": "Up to three. We split the dozen evenly between them."
+      },
+      {
+        "id": "3a06bf92-efda-4792-aeef-c3d1d4dffb69",
+        "max": 1,
+        "min": 1,
+        "name": "Tortilla",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "6943fd8d-23d3-436b-9375-077a9349e0a5",
+            "name": "Flour",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "224092ca-5729-4acf-8284-4871864b220b",
+            "name": "Corn",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.164Z",
+        "description": "Breakfast tacos come on flour unless you choose corn."
+      },
+      {
+        "id": "4f784ffb-6940-4548-b499-d3ad248449ab",
+        "max": 1,
+        "min": 1,
+        "name": "Tortilla",
+        "usedBy": 12,
+        "options": [
+          {
+            "id": "b91d6930-83a6-405d-8258-550ac67f5888",
+            "name": "Corn",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e5923368-a75b-4235-82a7-c15bae8143dc",
+            "name": "Flour",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1a6b1b61-9ddb-477d-8a9b-9bea369ba8de",
+            "name": "Blue corn",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.150Z",
+        "description": "Corn is pressed to order. Flour is made with wheat and butter."
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Lumbre Taquería",
+    "phone": "+17135550142",
+    "email": "hola@lumbre-taqueria.example",
+    "addressLine1": "2716 Tejado Street",
+    "addressLine2": null,
+    "locality": "Houston",
+    "region": "TX",
+    "postcode": "77011",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Chicago",
+    "taxMode": "exclusive",
+    "taxRatePpm": 82500,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 10,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 35,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "06:30",
+          "closes": "22:00",
+          "weekday": 1
+        },
+        {
+          "opens": "06:30",
+          "closes": "22:00",
+          "weekday": 2
+        },
+        {
+          "opens": "06:30",
+          "closes": "22:00",
+          "weekday": 3
+        },
+        {
+          "opens": "06:30",
+          "closes": "22:00",
+          "weekday": 4
+        },
+        {
+          "opens": "06:30",
+          "closes": "23:30",
+          "weekday": 5
+        },
+        {
+          "opens": "06:30",
+          "closes": "23:30",
+          "weekday": 6
+        },
+        {
+          "opens": "07:00",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "b87972cb-4769-4a6a-99c4-162e2fecf5ee",
+        "fee": 249,
+        "name": "East End",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4000,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T14:49:34.093Z"
+      },
+      {
+        "id": "4dae43be-d20a-4fcc-8ef3-3020ea66a341",
+        "fee": 299,
+        "name": "Second Ward",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "77003"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.103Z"
+      },
+      {
+        "id": "9bab141d-dd56-4f9d-98d9-be1afb962885",
+        "fee": 449,
+        "name": "Montrose",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "77006"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.112Z"
+      },
+      {
+        "id": "5dad4e4f-ff4d-4f9a-ab03-b2aba917cec4",
+        "fee": 499,
+        "name": "The Heights",
+        "active": true,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "77008"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.120Z"
+      },
+      {
+        "id": "a2bd1577-9151-4c3b-9325-12a6e8564136",
+        "fee": 349,
+        "name": "Magnolia Park",
+        "active": false,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "77012"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:49:34.127Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

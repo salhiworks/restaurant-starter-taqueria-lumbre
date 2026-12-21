@@ -1,0 +1,243 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/taqueria-lumbre (see PHOTOS.md). Every photo here was generated with AI on the owner’s Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero",
+   "ratio": "4:5",
+   "width": 1600,
+   "widths": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "Three tacos al pastor on waxed paper on a cobalt-blue table in hard sun, with pineapple, onion, cilantro, lime and a cup of salsa verde"
+  },
+  {
+   "name": "share",
+   "master": "generated/hero",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "Tacos al pastor with pineapple and lime on a cobalt-blue table"
+  },
+  {
+   "name": "al-pastor",
+   "master": "generated/hero",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Three tacos al pastor with pineapple, onion and cilantro",
+   "position": "centre"
+  },
+  {
+   "name": "suadero",
+   "master": "generated/suadero",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Three tacos de suadero with onion, cilantro and salsa roja"
+  },
+  {
+   "name": "carnitas",
+   "master": "generated/carnitas",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Three tacos de carnitas with radish, onion, cilantro and salsa verde"
+  },
+  {
+   "name": "hongos",
+   "master": "generated/hongos",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Three oyster-mushroom tacos with chile de árbol and lime"
+  },
+  {
+   "name": "papa-huevo",
+   "master": "generated/papa-huevo",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Two breakfast tacos of egg and potato on flour tortillas, one in foil"
+  },
+  {
+   "name": "quesabirria",
+   "master": "generated/quesabirria",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Three crisp quesabirria tacos with a cup of consomé"
+  },
+  {
+   "name": "docena",
+   "master": "generated/docena",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A tray of twelve tacos in three rows with four salsas, limes, onion and cilantro"
+  },
+  {
+   "name": "elote",
+   "master": "generated/elote",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Elote en vaso with mayonnaise, cotija, chile and lime"
+  },
+  {
+   "name": "guacamole",
+   "master": "generated/guacamole",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Guacamole in a stone molcajete beside house-fried corn chips"
+  },
+  {
+   "name": "agua-fresca",
+   "master": "generated/agua-fresca",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A cup of horchata and a cup of jamaica over ice"
+  },
+  {
+   "name": "churros",
+   "master": "generated/churros",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Three churros in cinnamon sugar with a cup of cajeta"
+  },
+  {
+   "name": "salsas",
+   "master": "generated/salsas",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "Five bowls of salsa from above on a cobalt-blue table: verde, roja, morita, habanero and pico de gallo"
+  },
+  {
+   "name": "trompo",
+   "master": "generated/trompo",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A trompo of al pastor with a pineapple on top, roasting against white tiles in a small kitchen"
+  },
+  {
+   "name": "press",
+   "master": "generated/press",
+   "ratio": "4:5",
+   "width": 1200,
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A cast-iron tortilla press beside a bowl of masa, with corn tortillas puffing on a black comal behind it"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A small taquería in afternoon sun: a pink plaster wall, a cobalt-blue counter with chrome stools and folding chairs by the window"
+  }
+ ]
+}

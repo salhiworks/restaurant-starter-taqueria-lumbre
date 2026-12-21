@@ -1,0 +1,103 @@
+{
+  "photos/hero.jpg": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+  ],
+  "photos/share.jpg": [],
+  "photos/al-pastor.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/suadero.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/carnitas.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/hongos.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/papa-huevo.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/quesabirria.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/docena.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/elote.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/guacamole.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/agua-fresca.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/churros.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/salsas.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/trompo.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/press.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/room.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ]
+}

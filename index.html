@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Lumbre Taquería — Tacos by the piece on Tejado Street, Houston</title>
+    <meta name="description" content="Tacos by the piece in Houston's East End: al pastor off the trompo, tortillas pressed to order and a free salsa bar. Order online for pickup or delivery.">
+    <meta name="theme-color" content="#f6c9d3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Lumbre Taquería">
+    <meta property="og:title" content="Lumbre Taquería — tacos by the piece, East End Houston">
+    <meta property="og:description" content="Al pastor off the trompo, tortillas pressed to order, a free salsa bar. Order online for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Tacos al pastor with pineapple and lime on a cobalt-blue table">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The tacos beside the first board are the largest picture at the top of the home page: fetch them first. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/hero.960w.avif" imagesrcset="/photos/hero.480w.avif 480w, /photos/hero.720w.avif 720w, /photos/hero.960w.avif 960w, /photos/hero.1280w.avif 1280w, /photos/hero.1600w.avif 1600w" imagesizes="(min-width: 1440px) 520px, (min-width: 1100px) 36vw, (min-width: 720px) 640px, 100vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Lumbre Taquería",
+        "servesCuisine": ["Mexican", "Tacos"],
+        "telephone": "+1-713-555-0142",
+        "email": "hola@lumbre-taqueria.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2716 Tejado Street",
+          "addressLocality": "Houston",
+          "addressRegion": "TX",
+          "postalCode": "77011",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
