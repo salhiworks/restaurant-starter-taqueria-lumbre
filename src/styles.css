@@ -748,3 +748,15 @@ html:has(.site-header.nav-open) { overflow: hidden; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
   .text-link:hover::after { transform: none; }
 }
+
+/* Names longer than this design's own: two lines instead of a header that runs off the screen. */
+.header-row:has(.is-long) .wordmark { flex: 0 1 auto; min-width: 0; }
+.header-row:has(.is-long) .wordmark-mark { flex: none; }
+.header-row .wordmark-name.is-long { min-width: 0; max-width: none; white-space: normal; line-height: 1.02; text-wrap: balance; overflow-wrap: anywhere; }
+.header-row:has(.is-long) .wordmark-place { display: none; }
+.header-row:has(.is-long) :is(.nav, .order-btn) { flex: none; }
+.header-row:has(.is-long) .nav a { white-space: nowrap; }
+@media (max-width: 719px) { .header-row .wordmark-name.is-long { font-size: min(18px, 4.9vw); } }
+
+/* One very long word: a little smaller, so it stays in one piece. */
+@media (max-width: 719px) { body:has(.long-word) .footer-mark { font-size: min(36px, 9vw); } }

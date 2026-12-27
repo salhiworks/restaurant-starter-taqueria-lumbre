@@ -118,7 +118,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <div className="wrap header-row">
             <Link to="/" className="wordmark">
               <Mark className="wordmark-mark" />
-              <span className="wordmark-name">{name}</span>
+              <span className={`wordmark-name${name.length > 15 ? ' is-long' : ''}${/\S{13,}/.test(name) ? ' long-word' : ''}`}>{name}</span>
               {place && <>{' '}<span className="wordmark-place">{place}</span></>}
               <span className="sr-only">, home</span>
             </Link>
